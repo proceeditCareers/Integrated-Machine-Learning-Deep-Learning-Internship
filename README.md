@@ -1,0 +1,2 @@
+# Integrated-Machine-Learning-Deep-Learning-Internship
+Central repository for the Integrated Machine Learning &amp; Deep Learning Internship at proceeditCareers. Houses structured assignments, data pipelines, classical ML and deep learning models (CNNs, RNNs, Transformers), evaluation benchmarks, and capstone deliverables built with Python, scikit-learn, PyTorch, and TensorFlow for real-world deployment.
