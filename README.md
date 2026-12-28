@@ -1,4 +1,4 @@
-# Integrated-Machine-Learning-Deep-Learning-Internship
+# Integrated-Machine-Learning-and-Deep-Learning-Internship
 Internship oppertunity for the Integrated Machine Learning &amp; Deep Learning Internship at proceeditCareers. Houses structured assignments, data pipelines, classical ML and deep learning models (CNNs, RNNs, Transformers), evaluation benchmarks, and capstone deliverables built with Python, scikit-learn, PyTorch, and TensorFlow for real-world deployment.
 Are you passionate about artificial intelligence, data-driven innovation, and cutting-edge machine learning?
 Join the Innovation Branch at Proceedit, where we explore how advanced analytics, AI, and generative technologies can transform industries and shape the future of intelligent automation.
